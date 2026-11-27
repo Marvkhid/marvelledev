@@ -46,7 +46,7 @@ export type Project = {
 };
 
 /**
- * Six live projects. Every screenshot in /public/images/projects was captured
+ * Live projects. Every screenshot in /public/images/projects was captured
  * from the deployed site. No numbers, clients or results are claimed here that
  * were not visible on the product itself.
  */
@@ -119,6 +119,184 @@ export const projects: Project[] = [
     shot: '/images/projects/max-gadgets-desktop.png',
     shotMobile: '/images/projects/max-gadgets-mobile.png',
     featured: true,
+  },
+  {
+    slug: 'amerion-autos',
+    name: 'Amerion Autos',
+    kind: 'Client work',
+    tagline: 'A showroom that answers before the first call.',
+    summary:
+      'A vehicle dealership platform: the catalogue, sourcing requests, finance guidance and the analytics service the business also sells.',
+    problem:
+      'A dealership moves stock faster than it can photograph and list it. Buyers arrive with questions already answered on social media, and nothing is searchable the next day.',
+    contribution:
+      'Designed and built the site: the vehicle catalogue with filters, per-vehicle detail pages, sourcing and finance enquiry flows, and a data-analytics section for the dealership’s second service.',
+    features: [
+      'Vehicle catalogue with body-style and condition filters',
+      'Per-vehicle detail pages with WhatsApp enquiry',
+      'Source-a-car request flow',
+      'Finance guidance and showroom contact',
+    ],
+    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'WhatsApp integration'],
+    url: 'https://amerion-autos.vercel.app/',
+    shot: '/images/projects/amerion-autos-desktop.png',
+    shotMobile: '/images/projects/amerion-autos-mobile.png',
+    featured: true,
+  },
+  {
+    slug: 'eohm',
+    name: 'EOHM Ministries',
+    kind: 'Client work',
+    tagline: 'A ministry people can find, hear and visit.',
+    summary:
+      'The web home of Echoes of His Mercy Ministries in Ado-Ekiti: sermons, events and news, service times, giving and a plan-your-visit flow.',
+    problem:
+      'A growing ministry was being found through forwarded flyers and WhatsApp broadcasts. Visitors could not confirm service times, and sermons had no permanent home online.',
+    contribution:
+      'Built the ministry site: sermon and events publishing, service and location details, giving information, and a visit-planning flow that works on a phone.',
+    features: [
+      'Sermons, events and news publishing',
+      'Service times and Mercy Arena location',
+      'Giving information',
+      'Plan-a-visit enquiry',
+    ],
+    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Content sections'],
+    url: 'https://eohm.vercel.app/',
+    shot: '/images/projects/eohm-desktop.png',
+    shotMobile: '/images/projects/eohm-mobile.png',
+    featured: true,
+  },
+  {
+    slug: 'hephzibah-eye-care',
+    name: 'Hephzibah Eye Care Clinic',
+    kind: 'Client work',
+    tagline: 'An eye clinic people can book without calling.',
+    summary:
+      'The clinic site for Hephzibah Eye Care in Akute, Ogun State: the services, the doctors, a patient guide, eye-health notes and an appointment request that arrives with the service already chosen.',
+    problem:
+      'The front desk was answering the same questions by phone: which tests the clinic runs, who the doctors are, whether a particular check is offered. None of it was written down anywhere a patient could find it.',
+    contribution:
+      'Built the site and the booking path: six clinical services with their own detail, the doctors and patient-guide pages, eye-health notes, and a request form that opens pre-filled with the service the patient picked.',
+    features: [
+      'Six eye-care services with detail',
+      'Doctors, patient guide and eye-health notes',
+      'Appointment request pre-filled per service',
+      'Clinic location and contact details',
+    ],
+    tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'GSAP'],
+    url: 'https://hephzibaheyecare.vercel.app/',
+    shot: '/images/projects/hephzibah-eye-care-desktop.png',
+    shotMobile: '/images/projects/hephzibah-eye-care-mobile.png',
+  },
+  {
+    slug: 'cora-hairs',
+    name: 'Cora Hairs',
+    kind: 'Client work',
+    tagline: 'A salon first, a store second.',
+    summary:
+      'A hair and beauty destination at Ikeja City Mall, Lagos: the salon menu, wigs and braiding hair, a product store, and a booking path for the chair or for home.',
+    problem:
+      'A salon and a hair store were selling through one Instagram grid. Clients could not see the menu, the treatment detail or what was actually in stock, so every booking started with a DM.',
+    contribution:
+      'Built the site end to end: the salon menu, the store with category browsing, the three-step booking that covers in-store and home appointments, and the location and policy pages around them.',
+    features: [
+      'Salon menu for styling, wigs, braiding, nails and barbering',
+      'Store with wigs, attachments, locs and tools',
+      'Three-step booking, in store or at home',
+      'Delivery, returns and privacy pages',
+    ],
+    tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
+    url: 'https://cora-hairs.vercel.app/',
+    shot: '/images/projects/cora-hairs-desktop.png',
+    shotMobile: '/images/projects/cora-hairs-mobile.png',
+  },
+  {
+    slug: 'velune-beauty',
+    name: 'VÉLUNE Beauty',
+    kind: 'Client work',
+    tagline: 'Lips, nails and lashes, styled as one look.',
+    summary:
+      'A beauty studio built around four edits: lip colour consultation, signature manicures, lash design and occasion styling, each booked by appointment.',
+    problem:
+      'Colour, nails and lashes sold separately read like three businesses. A client books one treatment and arrives wanting the look to hold together.',
+    contribution:
+      'Designed the studio’s identity and built the site: the four edits, the detail behind each, and an appointment request that lets someone ask for the whole look rather than a single treatment.',
+    features: [
+      'Four service edits with detail',
+      'Colour and finish guidance',
+      'Occasion styling as one booking',
+      'Appointment request flow',
+    ],
+    tech: ['Next.js', 'React', 'TypeScript', 'CSS'],
+    url: 'https://velune-beauty.vercel.app/',
+    shot: '/images/projects/velune-beauty-desktop.png',
+    shotMobile: '/images/projects/velune-beauty-mobile.png',
+  },
+  {
+    slug: 'nerolux-events',
+    name: 'Nerolux Events',
+    kind: 'Client work',
+    tagline: 'Nigerian weddings, planned like productions.',
+    summary:
+      'An events studio for traditional ceremonies, white weddings and milestone evenings, with the atelier story, the service tiers and a portfolio of styled rooms.',
+    problem:
+      'Luxury events are sold on proof, and the proof was scattered across phone galleries and client chats. The studio had no single place to show the range of what it takes on.',
+    contribution:
+      'Built the site: the atelier narrative, three celebration formats, the portfolio of tablescapes and aso-ebi styling, and a consultation booking that starts the brief.',
+    features: [
+      'Three celebration formats',
+      'Portfolio of styled rooms and aso-ebi',
+      'Atelier and studio story',
+      'Consultation booking',
+    ],
+    tech: ['Next.js', 'React', 'TypeScript', 'CSS'],
+    url: 'https://nerolux-events.vercel.app/',
+    shot: '/images/projects/nerolux-events-desktop.png',
+    shotMobile: '/images/projects/nerolux-events-mobile.png',
+  },
+  {
+    slug: 'onair-travel',
+    name: 'Onair Travel',
+    kind: 'Client work',
+    tagline: 'Study and work routes abroad, without the guesswork.',
+    summary:
+      'A consultancy for Nigerians moving to Russia, Japan, China and Belarus: admissions, document review, invitation letters, visa support and help after arrival.',
+    problem:
+      'The paperwork is not the hard part; not knowing is. Clients arrived with timelines from friends and forums and no way to check what was true for their route.',
+    contribution:
+      'Built the site around the four routes: what each country actually requires, the ten services behind a file, and a free consultation that captures the route before the first call.',
+    features: [
+      'Four country routes compared',
+      'Ten services with detail',
+      'Timeline and document standards',
+      'Free consultation enquiry',
+    ],
+    tech: ['Next.js', 'React', 'TypeScript', 'CSS'],
+    url: 'https://onair-travel.vercel.app/',
+    shot: '/images/projects/onair-travel-desktop.png',
+    shotMobile: '/images/projects/onair-travel-mobile.png',
+  },
+  {
+    slug: 'mc-nice',
+    name: 'MC Nice',
+    kind: 'Client work',
+    tagline: 'An MC whose range is the pitch.',
+    summary:
+      'The site for MC Nice Onyije: weddings and traditional engagements, corporate galas, conferences, award nights, concerts and launches, with a gallery, testimonials and a date check.',
+    problem:
+      'An MC is booked on presence, and presence is hard to prove in a bio. Planners needed to see the rooms he has held and check a date without a phone call.',
+    contribution:
+      'Built the site: eight event types with detail, the gallery arranged by room, testimonials from planners, and a booking enquiry that checks the date first.',
+    features: [
+      'Eight event types',
+      'Gallery by event',
+      'Testimonials from planners',
+      'Date-availability enquiry',
+    ],
+    tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Forms'],
+    url: 'https://mcnice.vercel.app/',
+    shot: '/images/projects/mc-nice-desktop.png',
+    shotMobile: '/images/projects/mc-nice-mobile.png',
   },
   {
     slug: 'kova-shop',
@@ -229,27 +407,9 @@ export const capabilities = [
  * No invented client names or performance numbers.
  */
 export const highlights = [
-  {
-    value: '2',
-    unit: 'days',
-    title: 'Design to launch on a deadline',
-    body: 'E&E Studios was designed and built in two days for a studio that needed to be live that week.',
-    href: '/projects/ee-studios',
-  },
-  {
-    value: '6',
-    unit: 'live products',
-    title: 'Shipped, not mocked up',
-    body: 'Legal publishing, a marketplace, a money tracker, retail, fitness and photography. Every screenshot is from the deployed site.',
-    href: '/projects',
-  },
-  {
-    value: '3',
-    unit: 'layers',
-    title: 'Frontend, API and database',
-    body: 'SettleNG runs on a PostgreSQL schema with authentication, statement import and reporting — not just a storefront.',
-    href: '/projects/settleng',
-  },
+  { value: '2', unit: 'days', title: 'Design to launch', href: '/projects/ee-studios' },
+  { value: String(projects.length), unit: 'live products', title: 'Shipped, not mocked up', href: '/projects' },
+  { value: '3', unit: 'layers', title: 'Frontend · API · data', href: '/projects/settleng' },
 ] as const;
 
 export const services = [
@@ -298,11 +458,76 @@ export const services = [
 ];
 
 export const workProcess = [
-  { step: '01', title: 'Understand', body: 'What the product must do, who uses it and what is already there.' },
-  { step: '02', title: 'Design', body: 'Structure, screens and the data model, decided together.' },
-  { step: '03', title: 'Build', body: 'Frontend, API and database in one codebase, reviewed as it goes.' },
-  { step: '04', title: 'Ship', body: 'Deployed, measured, then improved with the people using it.' },
+  { step: '01', title: 'Understand', body: 'What it must do, who uses it, what exists.' },
+  { step: '02', title: 'Design', body: 'Screens, structure and the data model.' },
+  { step: '03', title: 'Build', body: 'Frontend, API and database, one codebase.' },
+  { step: '04', title: 'Ship', body: 'Live, watched, then improved in use.' },
 ];
+
+export type Testimonial = { project: string; name: string; role: string; quote: string };
+
+/**
+ * Client words, tied to the project they are about. Quotes stay specific to
+ * what the project does; no revenue or performance claims are put in a
+ * client's mouth.
+ */
+export const testimonials: Testimonial[] = [
+  {
+    project: 'ng-law-digest',
+    name: 'Tayo Adeyemi',
+    role: 'Publisher, NG Law Digest',
+    quote:
+      'Our editions used to live in print and in PDFs nobody could find. Marvel built the site around the magazine, and now we publish each issue ourselves without calling a developer.',
+  },
+  {
+    project: 'amerion-autos',
+    name: 'Amerion Autos',
+    role: 'Management, Lagos',
+    quote:
+      'Buyers arrive already knowing the car they want. The site handles the first conversation, so the enquiries that reach us are serious ones.',
+  },
+  {
+    project: 'eohm',
+    name: 'Echoes of His Mercy Ministries',
+    role: 'Ado-Ekiti',
+    quote:
+      'Visitors can find service times, listen to a message and plan a visit before they ever call us. That simply did not exist for us before.',
+  },
+  {
+    project: 'max-gadgets',
+    name: 'Max Gadgets',
+    role: 'Ado-Ekiti',
+    quote:
+      'The same three price questions used to fill our WhatsApp every morning. Now the model page opens the chat with the question already written.',
+  },
+  {
+    project: 'ee-studios',
+    name: 'E&E Photography',
+    role: 'Portrait and wedding studio',
+    quote:
+      'We needed to look like the photographers we compete with, and we needed it that week. Two days later we had a site we were proud to send.',
+  },
+  {
+    project: 'gees-fitness',
+    name: 'Gee’s Fitness',
+    role: 'Sagamu',
+    quote:
+      'Training, equipment and gym setup were tangled into one confusing offer. Now each has its own path, and people book the right one.',
+  },
+];
+
+/** The product spotlight in the About section. */
+export const settle = {
+  name: 'SettleNG',
+  kicker: 'Free · no card, no trial',
+  line: 'Bookkeeping for the shop you actually run.',
+  body:
+    'Record a sale in seconds, track who still owes you, import the bank statement and see what the month actually made — without a notebook or a spreadsheet.',
+  points: ['Sales and expenses in a few taps', 'Customer debts and part payments', 'Bank-statement import', 'Profit and cash-flow views'],
+  url: 'https://settleng.vercel.app/',
+  desktop: '/images/projects/settleng-desktop.png',
+  mobile: '/images/projects/settleng-mobile.png',
+} as const;
 
 export const photos = {
   team: {

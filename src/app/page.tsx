@@ -8,6 +8,10 @@ import { CtaBand } from '@/components/CtaBand';
 import { WorldCanvas } from '@/components/WorldCanvas';
 import { ReelStrip } from '@/components/ReelStrip';
 import { ProcessFilm } from '@/components/ProcessFilm';
+import { Testimonials } from '@/components/Testimonials';
+import { Proof } from '@/components/Proof';
+import { SettleSpot } from '@/components/SettleSpot';
+import { Tilt } from '@/components/Tilt';
 import { capabilities, featured, highlights, photos, services, site, stack } from '@/lib/site';
 import { meta } from '@/lib/seo';
 
@@ -43,8 +47,8 @@ export default function Home() {
           <span className="hero-status"><i /> Available for work · {site.location}</span>
           <h1>I build digital products that solve real problems.</h1>
           <p className="lead">
-            I’m Marvel Adeniyi, a full-stack software developer. I design and build websites, web
-            applications and the systems behind them — frontend, API and database.
+            Full-stack developer in Lagos. I design and build the interface, the API and the
+            database behind it.
           </p>
           <div className="row">
             <Link className="btn" href="/projects">View my work</Link>
@@ -86,46 +90,30 @@ export default function Home() {
         <div className="wrap">
           <Reveal>
             <p className="eyebrow">Selected work</p>
-            <h2>Six products. Every screenshot from the live site.</h2>
+            <h2>Work you can open right now.</h2>
             <p className="lead" style={{ marginTop: 14 }}>
-              Client work, product builds and one marketplace still in progress — described honestly,
-              with the part I actually built.
+              Every screenshot is from the deployed site.
             </p>
           </Reveal>
 
           <div className="p-grid featured-grid" style={{ marginTop: 36 }}>
             {featured.map((p, i) => (
               <Reveal key={p.slug} style={{ transitionDelay: `${i * 70}ms` }}>
-                <ProjectCard project={p} priority={i === 0} />
+                <Tilt>
+                  <ProjectCard project={p} priority={i === 0} />
+                </Tilt>
               </Reveal>
             ))}
-          </div>
-
-          <div className="row" style={{ marginTop: 30 }}>
-            <Link className="btn-ghost" href="/projects">See all six projects</Link>
           </div>
         </div>
       </section>
 
-      {/* Highlights */}
-      <section className="section" id="impact" data-chapter="Impact">
+      <Testimonials />
+
+      {/* Figures */}
+      <section className="section proof-section" id="impact" data-chapter="Proof">
         <div className="wrap">
-          <Reveal>
-            <p className="eyebrow">Built with purpose. Delivered with impact.</p>
-            <h2>What the work actually says.</h2>
-          </Reveal>
-          <div className="hl-grid" style={{ marginTop: 32 }}>
-            {highlights.map((h, i) => (
-              <Reveal key={h.title} style={{ transitionDelay: `${i * 70}ms` }}>
-                <div className="hl">
-                  <b>{h.value}<small>{h.unit}</small></b>
-                  <h3>{h.title}</h3>
-                  <p>{h.body}</p>
-                  <Link className="link-arrow" href={h.href}>See it <span>→</span></Link>
-                </div>
-              </Reveal>
-            ))}
-          </div>
+          <Proof items={highlights} />
         </div>
       </section>
 
@@ -137,8 +125,7 @@ export default function Home() {
               <p className="eyebrow">What I do</p>
               <h2>Frontend, backend and the database between them.</h2>
               <p className="lead" style={{ marginTop: 14 }}>
-                I work across the stack, so a screen, an endpoint and a table are designed together
-                instead of handed between three people.
+                A screen, an endpoint and a table designed together — not handed between three people.
               </p>
               <div className="caps" style={{ marginTop: 26 }}>
                 {capabilities.map((c) => (
@@ -163,15 +150,12 @@ export default function Home() {
         <div className="wrap">
           <Reveal>
             <p className="eyebrow">Services</p>
-            <h2>What I can build for a business.</h2>
+            <h2>What I can build.</h2>
           </Reveal>
           <div className="g-chips">
             {services.map((s) => (
               <Link className="chip chip-lg" key={s.title} href="/services">{s.title} →</Link>
             ))}
-          </div>
-          <div className="row" style={{ marginTop: 26 }}>
-            <Link className="btn-ghost" href="/services">How I work with clients</Link>
           </div>
         </div>
       </section>
@@ -186,7 +170,7 @@ export default function Home() {
               <p className="lead" style={{ marginTop: 14 }}>
                 I studied Computer Engineering at Ekiti State University and chose software
                 engineering as my specialisation. Since then I’ve built for law publishing, retail,
-                fitness, photography and small-business finance.
+                fitness, photography, automotive and ministry.
               </p>
               <p className="muted">
                 I care about the whole product: the problem, the person using it, the data behind it
@@ -201,22 +185,17 @@ export default function Home() {
               <Image src="/images/jersey.jpg" alt="Marvel Adeniyi at a display in a MARVEL 21 jersey" fill sizes="(max-width: 900px) 100vw, 42vw" />
             </Reveal>
           </div>
+
+          <Reveal style={{ marginTop: 40 }}>
+            <SettleSpot compact />
+          </Reveal>
         </div>
       </section>
 
       {/* Process */}
       <section className="section" id="process" data-chapter="Process">
         <div className="wrap">
-          <Reveal>
-            <p className="eyebrow">How I work</p>
-            <h2>Four steps, no surprises.</h2>
-            <p className="lead" style={{ marginTop: 14 }}>
-              The whole process, start to launch — played out scene by scene.
-            </p>
-          </Reveal>
-          <Reveal style={{ marginTop: 34 }}>
-            <ProcessFilm />
-          </Reveal>
+          <ProcessFilm />
         </div>
       </section>
 

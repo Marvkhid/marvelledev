@@ -2,7 +2,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Reveal } from '@/components/Reveal';
 import { CtaBand } from '@/components/CtaBand';
-import { photos, site, workProcess } from '@/lib/site';
+import { ProcessFilm } from '@/components/ProcessFilm';
+import { SettleSpot } from '@/components/SettleSpot';
+import { photos, site } from '@/lib/site';
 import { meta } from '@/lib/seo';
 
 export const metadata = meta(
@@ -74,17 +76,7 @@ export default function About() {
 
       <section className="section">
         <div className="wrap">
-          <p className="eyebrow">How I work</p>
-          <h2>Short projects, visible progress.</h2>
-          <div className="steps">
-            {workProcess.map((s) => (
-              <div className="step" key={s.step}>
-                <span>{s.step}</span>
-                <h3>{s.title}</h3>
-                <p>{s.body}</p>
-              </div>
-            ))}
-          </div>
+          <ProcessFilm />
           <div className="split" style={{ marginTop: 48 }}>
             <Reveal className="media">
               <Image src={photos.team.src} alt={photos.team.alt} fill sizes="(max-width: 900px) 100vw, 46vw" />
@@ -102,11 +94,17 @@ export default function About() {
         </div>
       </section>
 
+      <section className="section" id="settleng" data-chapter="SettleNG">
+        <div className="wrap">
+          <SettleSpot />
+        </div>
+      </section>
+
       <CtaBand
         title="If that sounds like the developer you need, say hello."
         body="Recruiters, teams and business owners all get the same answer: what I can do, what it costs and when it can be live."
         primary={{ label: 'Contact me', href: '/contact' }}
-        secondary={{ label: 'Read the case studies', href: '/projects' }}
+        secondary={{ label: 'See the work', href: '/projects' }}
       />
     </>
   );

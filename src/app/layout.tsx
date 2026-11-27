@@ -7,6 +7,7 @@ import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { Hud } from '@/components/Hud';
 import { CinemaIntro } from '@/components/CinemaIntro';
+import { Snow } from '@/components/Snow';
 import { site } from '@/lib/site';
 
 export const metadata: Metadata = {
@@ -59,6 +60,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <a className="skip" href="#main">Skip to content</a>
+        <Snow />
         <CinemaIntro />
         <Header />
         <Hud />

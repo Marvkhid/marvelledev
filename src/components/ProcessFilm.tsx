@@ -3,60 +3,12 @@ import { useEffect, useRef, useState } from 'react';
 import { workProcess } from '@/lib/site';
 
 /**
- * "How I work" as a short film: four scenes that cut on their own, each with its
- * own frame (a document, a layout, code, a launch), played inside a small player
- * with chapter controls. It stops when off screen or in a hidden tab, never
- * autoplays for visitors who prefer reduced motion, and every step's text is in
- * the document whether or not the film is running.
+ * "How I work" as a short film: four scenes on a timer, typography only.
+ * No stock imagery and no drawings — the numbers, the words and the cut are
+ * the design. It stops off screen or in a hidden tab, never autoplays for
+ * reduced-motion visitors, and every step is in the document for search.
  */
 const SLIDE_MS = 5200;
-
-function Art({ index }: { index: number }) {
-  const common = { fill: 'none', strokeWidth: 1.3, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const };
-
-  if (index === 0) {
-    return (
-      <svg viewBox="0 0 220 150" role="presentation">
-        <rect x="22" y="18" width="140" height="106" rx="10" {...common} />
-        <path d="M40 42h74M40 58h96M40 74h58" {...common} />
-        <circle cx="150" cy="96" r="24" {...common} className="ac" />
-        <path d="M167 113l18 18" {...common} className="ac" />
-      </svg>
-    );
-  }
-  if (index === 1) {
-    return (
-      <svg viewBox="0 0 220 150" role="presentation">
-        <rect x="18" y="16" width="184" height="118" rx="10" {...common} />
-        <path d="M18 38h184M60 38v96" {...common} />
-        <rect x="74" y="52" width="52" height="30" rx="5" {...common} className="ac" />
-        <rect x="136" y="52" width="52" height="30" rx="5" {...common} />
-        <rect x="74" y="92" width="114" height="26" rx="5" {...common} />
-        <path d="M32 60h16M32 76h16M32 92h16" {...common} />
-      </svg>
-    );
-  }
-  if (index === 2) {
-    return (
-      <svg viewBox="0 0 220 150" role="presentation">
-        <path d="M56 34L30 75l26 41M164 34l26 41-26 41" {...common} className="ac" />
-        <path d="M74 52h58M74 70h96M74 88h72M74 106h44" {...common} />
-        <circle cx="150" cy="106" r="4" className="ac" fill="currentColor" />
-      </svg>
-    );
-  }
-  return (
-    <svg viewBox="0 0 220 150" role="presentation">
-      <path d="M28 126h164" {...common} />
-      <rect x="44" y="96" width="22" height="30" rx="4" {...common} />
-      <rect x="80" y="80" width="22" height="46" rx="4" {...common} />
-      <rect x="116" y="62" width="22" height="64" rx="4" {...common} />
-      <rect x="152" y="44" width="22" height="82" rx="4" {...common} className="ac" />
-      <path d="M40 66l34-22 40-10" {...common} className="ac" />
-      <path d="M104 32h14v14" {...common} className="ac" />
-    </svg>
-  );
-}
 
 export function ProcessFilm() {
   const [active, setActive] = useState(0);
@@ -112,9 +64,11 @@ export function ProcessFilm() {
               <p>{s.body}</p>
             </div>
           ))}
+          <span className="proc-sweep" aria-hidden="true" key={`sweep-${active}-${runId}`} />
         </div>
-        <div className="proc-art" aria-hidden="true" key={active}>
-          <Art index={active} />
+
+        <div className="proc-side" aria-hidden="true">
+          <span className="proc-ghost" key={`ghost-${active}`}>{scene.step}</span>
         </div>
       </div>
 

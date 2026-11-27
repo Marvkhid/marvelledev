@@ -7,7 +7,7 @@ import { meta } from '@/lib/seo';
 
 export const metadata = meta(
   'Work',
-  'Six live products by Marvel Adeniyi: legal publishing, marketplace, money tracking, retail, fitness and photography.',
+  'Live products by Marvel Adeniyi: legal publishing, eye care, hair and beauty, events, travel, automotive, ministry, marketplace, money tracking, retail, fitness and photography.',
   '/projects',
 );
 

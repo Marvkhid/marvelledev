@@ -5,7 +5,7 @@ import type { Project } from '@/lib/site';
 export function ProjectCard({ project, priority = false }: { project: Project; priority?: boolean }) {
   return (
     <article className="p-card">
-      <Link href={`/projects/${project.slug}`} className="p-media" aria-label={`${project.name} case study`}>
+      <Link href={`/projects/${project.slug}`} className="p-media" aria-label={`${project.name} project`}>
         <Image
           src={project.shot}
           alt={`${project.name} homepage`}
@@ -23,9 +23,6 @@ export function ProjectCard({ project, priority = false }: { project: Project; p
         <p>{project.tagline}</p>
         <div className="p-tags">
           {project.tech.slice(0, 4).map((t) => <span className="chip" key={t}>{t}</span>)}
-        </div>
-        <div className="p-links">
-          <Link className="link-arrow" href={`/projects/${project.slug}`}>Read the case study <span>→</span></Link>
         </div>
       </div>
     </article>

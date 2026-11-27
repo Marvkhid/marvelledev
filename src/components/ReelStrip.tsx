@@ -8,7 +8,7 @@ export function ReelStrip() {
     <section className="reel" id="reel" data-chapter="The reel">
       <div className="reel-head wrap">
         <p className="eyebrow">The reel</p>
-        <h2>Six frames. Six live products.</h2>
+        <h2>Every product, one reel.</h2>
       </div>
       <div className="reel-track">
         {projects.map((project, i) => (
@@ -21,7 +21,7 @@ export function ReelStrip() {
             />
             <span className="reel-meta">
               <b>{project.name}</b>
-              <em>{String(i + 1).padStart(2, '0')} / 06</em>
+              <em>{String(i + 1).padStart(2, '0')} / {String(projects.length).padStart(2, '0')}</em>
             </span>
           </Link>
         ))}
