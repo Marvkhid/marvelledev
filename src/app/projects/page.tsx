@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { ProjectCard } from '@/components/ProjectCard';
 import { Reveal } from '@/components/Reveal';
+import { Tilt } from '@/components/Tilt';
 import { CtaBand } from '@/components/CtaBand';
 import { photos, projects, site } from '@/lib/site';
 import { meta } from '@/lib/seo';
@@ -27,10 +28,12 @@ export default function Projects() {
       </section>
 
       <section className="wrap" style={{ paddingBottom: 20 }}>
-        <div className="p-grid">
+        <div className="p-grid stagger">
           {projects.map((p, i) => (
-            <Reveal key={p.slug} style={{ transitionDelay: `${(i % 2) * 80}ms` }}>
-              <ProjectCard project={p} priority={i < 2} />
+            <Reveal key={p.slug} style={{ transitionDelay: `${(i % 2) * 90}ms` }}>
+              <Tilt>
+                <ProjectCard project={p} priority={i < 2} index={i} />
+              </Tilt>
             </Reveal>
           ))}
         </div>

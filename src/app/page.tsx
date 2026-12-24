@@ -100,7 +100,7 @@ export default function Home() {
             {featured.map((p, i) => (
               <Reveal key={p.slug} style={{ transitionDelay: `${i * 70}ms` }}>
                 <Tilt>
-                  <ProjectCard project={p} priority={i === 0} />
+                  <ProjectCard project={p} priority={i === 0} index={i} />
                 </Tilt>
               </Reveal>
             ))}

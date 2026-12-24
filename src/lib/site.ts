@@ -365,28 +365,6 @@ export const projects: Project[] = [
     shotMobile: '/images/projects/your24homes-mobile.png',
   },
   {
-    slug: 'ekiti-tourist',
-    name: 'Ekiti Tourist Attraction Centre',
-    kind: 'Client work',
-    tagline: 'A state built to inspire visitors.',
-    summary:
-      'A tourism guide for Ekiti State: the attractions, hills, waterfalls and cultural spots, articles on the blog, a feedback form and visitor accounts.',
-    problem:
-      'Ekiti has places worth the trip, but visitors had no single place to find them. Each attraction lived in a separate post or a forwarded picture.',
-    contribution:
-      'Built the site: the attractions directory with detail pages, the blog, visitor sign-up and a feedback form, with a layout that works on a phone.',
-    features: [
-      'Attractions directory with detail pages',
-      'Blog for travel guides and news',
-      'Visitor sign-up and login',
-      'Feedback form',
-    ],
-    tech: ['Next.js', 'React', 'TypeScript', 'CSS'],
-    url: 'https://ekiti-tourist.vercel.app/',
-    shot: '/images/projects/ekiti-tourist-desktop.png',
-    shotMobile: '/images/projects/ekiti-tourist-mobile.png',
-  },
-  {
     slug: 'kova-shop',
     name: 'Kova Shop',
     kind: 'In progress',
