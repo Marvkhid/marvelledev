@@ -299,6 +299,94 @@ export const projects: Project[] = [
     shotMobile: '/images/projects/mc-nice-mobile.png',
   },
   {
+    slug: 'classikroyal',
+    name: 'ClassikRoyal',
+    kind: 'Client work',
+    tagline: 'Cleaning, errands and concierge across Abuja.',
+    summary:
+      'A site for ClassikRoyal Errands & Concierge Services: five cleaning lines, an errand menu that covers daily life, logistics and a booking path for a viewing or a quote.',
+    problem:
+      'Cleaning, errands and logistics were sold through one Instagram page. Clients could not see the scope of a clean or which errands were covered, so every booking started with the same set of questions.',
+    contribution:
+      'Built the site: five service lines with scope, steps and what to expect, the errand menu, the cleaning page and a booking flow that captures the service before the first call.',
+    features: [
+      'Five cleaning service lines with detail',
+      'Errand menu covering pick-ups, bills, bank and pharmacy runs',
+      'Logistics and service pages',
+      'Booking and quote request flow',
+    ],
+    tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Motion'],
+    url: 'https://classikroyal.vercel.app/',
+    shot: '/images/projects/classikroyal-desktop.png',
+    shotMobile: '/images/projects/classikroyal-mobile.png',
+  },
+  {
+    slug: 'unitouch',
+    name: 'UNITOUCH',
+    kind: 'Client work',
+    tagline: 'A beauty, spa and grooming house in Ikeja.',
+    summary:
+      'A six-page site for UNITOUCH in Ikeja, Lagos: spa treatments, beauty services, a shop for everyday essentials, a gallery and booking for a session or an order.',
+    problem:
+      'A beauty house that offers treatments, grooming and products should read as one experience. Split across social posts, clients could not see what a session involved or what was in the shop.',
+    contribution:
+      'Built the site end to end: the service catalogue with what each session involves, the shop with a local cart, the gallery, and booking and ordering paths that hand off to WhatsApp with the details filled in.',
+    features: [
+      'Service catalogue with process and options',
+      'Shop with categories and cart',
+      'Gallery and about pages',
+      'Booking and WhatsApp order flows',
+    ],
+    tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
+    url: 'https://unitouch-roan.vercel.app/',
+    shot: '/images/projects/unitouch-desktop.png',
+    shotMobile: '/images/projects/unitouch-mobile.png',
+  },
+  {
+    slug: 'your24homes',
+    name: 'Your 24 Homes Realtor',
+    kind: 'Client work',
+    tagline: 'Land and property, with the paperwork in view.',
+    summary:
+      'A property sales and land advisory site for Your 24 Homes Realtor in Lagos and Ogun: the catalogue, estate developments, buyer guides, inspection booking and enquiry forms.',
+    problem:
+      'Buyers were choosing land from flyers and chat forwards. They needed to check plot prices, payment plans and documentation before they travelled for an inspection.',
+    contribution:
+      'Built the site: a filterable property catalogue, full property files with plot pricing and payment structure, estate brochures, eight buyer-education guides and an inspection booking that opens a WhatsApp enquiry.',
+    features: [
+      'Filterable property catalogue by type, location, price and payment plan',
+      'Property files with plot pricing and documentation',
+      'Estate pages and eight buyer-education guides',
+      'Inspection and enquiry forms',
+    ],
+    tech: ['Next.js', 'React', 'TypeScript', 'CSS'],
+    url: 'https://your24homes.vercel.app/',
+    shot: '/images/projects/your24homes-desktop.png',
+    shotMobile: '/images/projects/your24homes-mobile.png',
+  },
+  {
+    slug: 'ekiti-tourist',
+    name: 'Ekiti Tourist Attraction Centre',
+    kind: 'Client work',
+    tagline: 'A state built to inspire visitors.',
+    summary:
+      'A tourism guide for Ekiti State: the attractions, hills, waterfalls and cultural spots, articles on the blog, a feedback form and visitor accounts.',
+    problem:
+      'Ekiti has places worth the trip, but visitors had no single place to find them. Each attraction lived in a separate post or a forwarded picture.',
+    contribution:
+      'Built the site: the attractions directory with detail pages, the blog, visitor sign-up and a feedback form, with a layout that works on a phone.',
+    features: [
+      'Attractions directory with detail pages',
+      'Blog for travel guides and news',
+      'Visitor sign-up and login',
+      'Feedback form',
+    ],
+    tech: ['Next.js', 'React', 'TypeScript', 'CSS'],
+    url: 'https://ekiti-tourist.vercel.app/',
+    shot: '/images/projects/ekiti-tourist-desktop.png',
+    shotMobile: '/images/projects/ekiti-tourist-mobile.png',
+  },
+  {
     slug: 'kova-shop',
     name: 'Kova Shop',
     kind: 'In progress',
