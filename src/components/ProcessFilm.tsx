@@ -51,7 +51,7 @@ export function ProcessFilm() {
   return (
     <div className="proc" ref={host} data-playing={playing && !reduced}>
       <div className="proc-top">
-        <span className="proc-label"><i />Process film · {workProcess.length} scenes</span>
+        <span className="proc-label"><i />How I work</span>
         <span className="proc-count">0{active + 1} / 0{workProcess.length}</span>
       </div>
 

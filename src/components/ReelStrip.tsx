@@ -7,8 +7,8 @@ export function ReelStrip() {
   return (
     <section className="reel" id="reel" data-chapter="The reel">
       <div className="reel-head wrap">
-        <p className="eyebrow">The reel</p>
-        <h2>Every product, one reel.</h2>
+        <p className="eyebrow">More work</p>
+        <h2>The rest of the shelf.</h2>
       </div>
       <div className="reel-track">
         {projects.map((project, i) => (

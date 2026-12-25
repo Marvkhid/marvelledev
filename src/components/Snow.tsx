@@ -32,7 +32,7 @@ export function Snow() {
       const g = c.getContext('2d');
       if (!g) return c;
       const dark = document.documentElement.dataset.theme === 'dark';
-      const rgb = dark ? '255,255,255' : '96,124,190';
+      const rgb = dark ? '255,255,255' : '120,108,90';
       const grad = g.createRadialGradient(size / 2, size / 2, 0, size / 2, size / 2, size / 2);
       grad.addColorStop(0, `rgba(${rgb},1)`);
       grad.addColorStop(0.35, `rgba(${rgb},.75)`);

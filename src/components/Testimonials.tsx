@@ -57,7 +57,7 @@ export function Testimonials() {
         aria-label="What clients say"
       >
         <div className="tst-top">
-          <span className="tst-kicker"><i aria-hidden="true" />Client words</span>
+          <span className="tst-kicker">Kind words</span>
           <span className="tst-idx" aria-live="polite">
             {String(index + 1).padStart(2, '0')} <span>/ {String(testimonials.length).padStart(2, '0')}</span>
           </span>

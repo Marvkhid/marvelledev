@@ -10,7 +10,7 @@ export function Footer() {
       <div className="wrap">
         <div className="ft-grid">
           <div>
-            <Link href="/" className="brand" aria-label="MarvelleDev, home"><Logo size={28} /><span>MarvelleDev</span></Link>
+            <Link href="/" className="brand" aria-label="MarvelleDev, home"><Logo size={28} /><span>Marvel Adeniyi</span></Link>
             <p className="muted" style={{ marginTop: 14, maxWidth: 300, fontSize: 14.5 }}>
               Software engineer in Lagos. I design, build and ship web products — interface, API
               and database.

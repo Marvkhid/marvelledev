@@ -3,16 +3,14 @@ import Link from 'next/link';
 import { Reveal } from '@/components/Reveal';
 import { Marquee } from '@/components/Marquee';
 import { ArchDiagram } from '@/components/ArchDiagram';
-import { ProjectCard } from '@/components/ProjectCard';
 import { CtaBand } from '@/components/CtaBand';
-import { HeroCode } from '@/components/HeroCode';
+import { WorkShowcase } from '@/components/WorkShowcase';
 import { ReelStrip } from '@/components/ReelStrip';
 import { ProcessFilm } from '@/components/ProcessFilm';
 import { Testimonials } from '@/components/Testimonials';
 import { Proof } from '@/components/Proof';
 import { SettleSpot } from '@/components/SettleSpot';
-import { Tilt } from '@/components/Tilt';
-import { capabilities, featured, highlights, photos, services, site, stack } from '@/lib/site';
+import { capabilities, highlights, photos, services, site, stack } from '@/lib/site';
 import { meta } from '@/lib/seo';
 
 export const metadata = meta(
@@ -39,19 +37,18 @@ export default function Home() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      {/* Hero — the console */}
+      {/* Hero */}
       <section className="world" id="hero" data-chapter="Opening">
         <div className="wrap hero">
           <div className="hero-copy">
-            <span className="hero-status"><i /> Available for work · {site.location}</span>
-            <p className="hero-prompt mono"><span>~/</span> marvel adeniyi · software engineer</p>
-            <h1>I build software, end to end.</h1>
+            <p className="hero-kicker">Marvel Adeniyi — full-stack software engineer</p>
+            <h1>I build software, <em>end to end.</em></h1>
             <p className="lead">
               Full-stack engineer in Lagos. I write the interface, the API and the database behind
               a product — then ship it and keep it running.
             </p>
-            <div className="row">
-              <Link className="btn" href="/projects">See what I ship</Link>
+            <div className="row" style={{ marginTop: 28 }}>
+              <Link className="btn" href="/projects">View selected work</Link>
               <Link className="btn-ghost" href="/contact">Get in touch</Link>
             </div>
             <div className="fact-row">
@@ -60,41 +57,21 @@ export default function Home() {
               <div className="fact">Based in<b>{site.location}</b></div>
             </div>
           </div>
-
-          <div className="hero-code">
-            <HeroCode />
-          </div>
-        </div>
-        <div className="scroll-cue" aria-hidden="true">
-          <span>Scroll to read the code</span>
-          <i />
+          <figure className="hero-figure">
+            <div className="hero-portrait">
+              <Image src="/images/portrait.jpg" alt="Portrait of Marvel Adeniyi" fill priority sizes="(max-width: 900px) 90vw, 42vw" />
+            </div>
+            <figcaption>
+              <span>Marvel Adeniyi</span>
+              <span>Lagos, Nigeria</span>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
       <Marquee items={stack.map((s) => s.name)} />
 
-      {/* Selected work */}
-      <section className="section" id="work" data-chapter="Selected work">
-        <div className="wrap">
-          <Reveal>
-            <p className="eyebrow">Selected work</p>
-            <h2>Work you can open right now.</h2>
-            <p className="lead" style={{ marginTop: 14 }}>
-              Every screenshot is from the deployed site.
-            </p>
-          </Reveal>
-
-          <div className="p-grid featured-grid" style={{ marginTop: 36 }}>
-            {featured.map((p, i) => (
-              <Reveal key={p.slug} style={{ transitionDelay: `${i * 70}ms` }}>
-                <Tilt>
-                  <ProjectCard project={p} priority={i === 0} index={i} />
-                </Tilt>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
+      <WorkShowcase />
 
       <Testimonials />
 
@@ -116,9 +93,9 @@ export default function Home() {
                 A screen, an endpoint and a table designed together — not handed between three people.
               </p>
               <div className="caps" style={{ marginTop: 26 }}>
-                {capabilities.map((c) => (
+                {capabilities.map((c, i) => (
                   <div className="cap" key={c.title}>
-                    <span className="cap-file mono">{c.file}</span>
+                    <span className="cap-num">{String(i + 1).padStart(2, '0')}</span>
                     <h3>{c.title}</h3>
                     <p>{c.body}</p>
                     <span className="mono">{c.tech}</span>

@@ -46,7 +46,7 @@ export function Header() {
       <div className="nb">
         <Link href="/" className="brand" aria-label="MarvelleDev, home">
           <Logo size={30} />
-          <span>MarvelleDev<small>~/marvel adeniyi</small></span>
+          <span>Marvel Adeniyi</span>
         </Link>
 
         <nav className="nav" aria-label="Main">

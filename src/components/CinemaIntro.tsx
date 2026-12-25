@@ -189,7 +189,7 @@ export function CinemaIntro() {
           )}
         </h1>
         <p className="film-sub">Full-stack software engineer</p>
-        <p className="film-end">I build digital products that solve real problems.</p>
+        <p className="film-end">I build software, end to end.</p>
       </div>
 
       <div className="film-bot">
