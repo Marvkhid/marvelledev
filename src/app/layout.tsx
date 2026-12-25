@@ -1,10 +1,9 @@
 import type { Metadata, Viewport } from 'next';
 import '@fontsource-variable/inter';
 import '@fontsource-variable/jetbrains-mono';
-import '@fontsource/instrument-serif/400.css';
-import '@fontsource/instrument-serif/400-italic.css';
 import './globals.css';
 import './editorial.css';
+import './premium.css';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { Hud } from '@/components/Hud';
@@ -37,14 +36,14 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#F4F0E8' },
-    { media: '(prefers-color-scheme: dark)', color: '#161412' },
+    { media: '(prefers-color-scheme: light)', color: '#EEF1FB' },
+    { media: '(prefers-color-scheme: dark)', color: '#05060C' },
   ],
   width: 'device-width',
   initialScale: 1,
 };
 
-const themeScript = `try{var t=localStorage.getItem('mv-theme');document.documentElement.dataset.theme=t==='dark'?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}`;
+const themeScript = `try{var t=localStorage.getItem('mv-theme');document.documentElement.dataset.theme=t==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}`;
 
 // Marvel Assistant: the existing Dify agent, loaded through Dify's official
 // embed. Rendered once in the document head so the widget initialises exactly
@@ -53,7 +52,7 @@ const assistantConfig = `window.difyChatbotConfig={token:'X1atAuomTQvJOyJt',base
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-theme="light" suppressHydrationWarning>
+    <html lang="en" data-theme="dark" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <script dangerouslySetInnerHTML={{ __html: assistantConfig }} />

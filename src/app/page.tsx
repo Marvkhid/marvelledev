@@ -41,6 +41,7 @@ export default function Home() {
       <section className="world" id="hero" data-chapter="Opening">
         <div className="wrap hero">
           <div className="hero-copy">
+            <span className="hero-badge"><i aria-hidden="true" /> Available for new projects</span>
             <p className="hero-kicker">Marvel Adeniyi — full-stack software engineer</p>
             <h1>I build software, <em>end to end.</em></h1>
             <p className="lead">
@@ -58,8 +59,18 @@ export default function Home() {
             </div>
           </div>
           <figure className="hero-figure">
+            <span className="hero-halo" aria-hidden="true" />
             <div className="hero-portrait">
               <Image src="/images/portrait.jpg" alt="Portrait of Marvel Adeniyi" fill priority sizes="(max-width: 900px) 90vw, 42vw" />
+              <span className="hero-sheen" aria-hidden="true" />
+            </div>
+            <div className="hero-float">
+              <span className="hero-float-ic" aria-hidden="true">S</span>
+              <span><b>SettleNG</b><small>Free bookkeeping for traders</small></span>
+            </div>
+            <div className="hero-float2">
+              <b>17</b>
+              <small>live products</small>
             </div>
             <figcaption>
               <span>Marvel Adeniyi</span>

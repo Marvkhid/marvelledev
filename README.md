@@ -18,13 +18,14 @@ npm run typecheck && npm run build && npm start
 | Projects, screenshots, stack, services, process | `src/lib/site.ts` |
 | Colours, both themes | `src/app/globals.css` (`:root` light, `[data-theme="dark"]` dark) |
 | Contact page FAQs (and their structured data) | `src/lib/knowledge.ts` |
-| Project screenshots | `public/images/projects/<slug>-desktop.png` and `-mobile.png` |
+| Project screenshots | `public/images/projects/<slug>-desktop.jpg` and `-mobile.jpg` |
 | Supporting photography | `public/images/scenes/` |
 | Chapters in the HUD rail | `data-chapter` on sections (home page) |
 
 ## Project screenshots
 Every screenshot in `public/images/projects/` was captured from the live deployment at
-1440 × 900 (desktop) and 390 × 844 (mobile). If a site changes, re-capture and overwrite the
+1440 × 900 (desktop) and 390 × 844 (mobile), and stored as a compressed JPG. Images are
+served unoptimised from `/public` (see `next.config.mjs`). If a site changes, re-capture and overwrite the
 file — the filename is what `src/lib/site.ts` points at. E&E Studios runs a full-screen intro
 that headless browsers render as a black frame; dismiss it ("Skip intro") before capturing.
 

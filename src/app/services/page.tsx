@@ -17,7 +17,7 @@ export default function Services() {
     <>
       <section className="wrap" style={{ paddingTop: 'clamp(36px,5vw,60px)' }}>
         <p className="eyebrow">Services</p>
-        <h1 style={{ maxWidth: 900 }}>Software engineering, from the screen to the database.</h1>
+        <h1 style={{ maxWidth: 980 }}>Software engineering, from the screen to the <em>database.</em></h1>
         <p className="lead" style={{ marginTop: 18 }}>
           I build and ship web software on both sides of the stack — the interface people use, and
           the API, database and logic that make it work. Scope and price are agreed before anything

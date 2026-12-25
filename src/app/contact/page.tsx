@@ -24,7 +24,7 @@ export default function Contact() {
 
       <section className="wrap" style={{ paddingTop: 'clamp(36px,5vw,60px)' }}>
         <p className="eyebrow">Contact</p>
-        <h1 style={{ maxWidth: 820 }}>Tell me what you’re building.</h1>
+        <h1 style={{ maxWidth: 900 }}>Tell me what you’re <em>building.</em></h1>
         <p className="lead" style={{ marginTop: 16 }}>
           Every enquiry on this site comes to one inbox: {site.email}. Include the goal, the
           deadline if you have one, and anything already in place.

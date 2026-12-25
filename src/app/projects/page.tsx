@@ -16,7 +16,7 @@ export default function Projects() {
     <>
       <section className="wrap" style={{ paddingTop: 'clamp(36px,5vw,60px)' }}>
         <p className="eyebrow">Work</p>
-        <h1 style={{ maxWidth: 900 }}>Products I designed and built, live.</h1>
+        <h1 style={{ maxWidth: 960 }}>Products I designed and built, <em>live.</em></h1>
         <p className="lead" style={{ marginTop: 18 }}>
           Every card is a deployed site, and every screenshot was captured from it. Client work is
           labelled; anything unfinished says so.

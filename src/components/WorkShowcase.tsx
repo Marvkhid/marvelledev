@@ -25,7 +25,7 @@ export function WorkShowcase() {
 
         <div className="work-list">
           {featured.map((p, i) => (
-            <article className={`work-row${i % 2 ? ' is-flip' : ''}`} key={p.slug}>
+            <article className={`work-row tone-${(i % 5) + 1}${i % 2 ? ' is-flip' : ''}`} key={p.slug}>
               <Reveal className="work-text">
                 <p className="work-meta">
                   <span className="work-idx">{String(i + 1).padStart(2, '0')}</span>

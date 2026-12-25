@@ -1,7 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   poweredByHeader: false,
-  images: { formats: ['image/avif', 'image/webp'] },
+  // Screenshots are compressed JPGs served straight from /public, so the site
+  // does not depend on a hosted image optimiser or its monthly quota.
+  images: { unoptimized: true },
   async redirects() {
     return [
       { source: '/why-a-website', destination: '/services', permanent: true },
