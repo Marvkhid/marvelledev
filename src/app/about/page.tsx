@@ -9,7 +9,7 @@ import { meta } from '@/lib/seo';
 
 export const metadata = meta(
   'About Marvel Adeniyi',
-  'Full-stack software developer in Lagos. B.Eng. Computer Engineering, Ekiti State University, with software engineering as my specialisation.',
+  'Full-stack software engineer in Lagos. B.Eng. Computer Engineering, Ekiti State University, with software engineering as my specialisation.',
   '/about',
 );
 
@@ -22,7 +22,7 @@ export default function About() {
             <p className="eyebrow">About</p>
             <h1>I build the whole product, not just the screen.</h1>
             <p className="lead" style={{ marginTop: 18 }}>
-              I’m Marvel Adeniyi, a full-stack software developer in {site.location}. I take a
+              I’m Marvel Adeniyi, a full-stack software engineer in {site.location}. I take a
               problem from a blank page to something people use: the interface, the API, the database
               and the deployment.
             </p>

@@ -5,7 +5,7 @@ import { Marquee } from '@/components/Marquee';
 import { ArchDiagram } from '@/components/ArchDiagram';
 import { ProjectCard } from '@/components/ProjectCard';
 import { CtaBand } from '@/components/CtaBand';
-import { WorldCanvas } from '@/components/WorldCanvas';
+import { HeroCode } from '@/components/HeroCode';
 import { ReelStrip } from '@/components/ReelStrip';
 import { ProcessFilm } from '@/components/ProcessFilm';
 import { Testimonials } from '@/components/Testimonials';
@@ -16,7 +16,7 @@ import { capabilities, featured, highlights, photos, services, site, stack } fro
 import { meta } from '@/lib/seo';
 
 export const metadata = meta(
-  'Marvel Adeniyi — Full-Stack Software Developer',
+  'Marvel Adeniyi — Full-Stack Software Engineer',
   'I build digital products that solve real problems: websites, web applications and the systems behind them. React, Next.js, Node, NestJS and PostgreSQL.',
   '/',
 );
@@ -39,46 +39,34 @@ export default function Home() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      {/* Hero — the world */}
+      {/* Hero — the console */}
       <section className="world" id="hero" data-chapter="Opening">
-        <WorldCanvas />
         <div className="wrap hero">
-        <div>
-          <span className="hero-status"><i /> Available for work · {site.location}</span>
-          <h1>I build digital products that solve real problems.</h1>
-          <p className="lead">
-            Full-stack developer in Lagos. I design and build the interface, the API and the
-            database behind it.
-          </p>
-          <div className="row">
-            <Link className="btn" href="/projects">View my work</Link>
-            <Link className="btn-ghost" href="/contact">Let’s work together</Link>
-          </div>
-          <div className="fact-row">
-            <div className="fact">Experience<b>{site.yearsExperience} years</b></div>
-            <div className="fact">Stack<b>React · Node · PostgreSQL</b></div>
-            <div className="fact">Based in<b>{site.location}</b></div>
-          </div>
-        </div>
-
-        <div className="hero-media">
-          <div className="hero-frame">
-            <Image
-              src="/images/portrait.jpg"
-              alt="Marvel Adeniyi, full-stack software developer"
-              fill
-              priority
-              sizes="(max-width: 1024px) 90vw, 480px"
-            />
-            <div className="hero-chip">
-              <span><b>Building now</b><br />SettleNG · money tracking</span>
-              <span aria-hidden="true">↗</span>
+          <div className="hero-copy">
+            <span className="hero-status"><i /> Available for work · {site.location}</span>
+            <p className="hero-prompt mono"><span>~/</span> marvel adeniyi · software engineer</p>
+            <h1>I build software, end to end.</h1>
+            <p className="lead">
+              Full-stack engineer in Lagos. I write the interface, the API and the database behind
+              a product — then ship it and keep it running.
+            </p>
+            <div className="row">
+              <Link className="btn" href="/projects">See what I ship</Link>
+              <Link className="btn-ghost" href="/contact">Get in touch</Link>
+            </div>
+            <div className="fact-row">
+              <div className="fact">Experience<b>{site.yearsExperience} years</b></div>
+              <div className="fact">Stack<b>TypeScript · Node · PostgreSQL</b></div>
+              <div className="fact">Based in<b>{site.location}</b></div>
             </div>
           </div>
-        </div>
+
+          <div className="hero-code">
+            <HeroCode />
+          </div>
         </div>
         <div className="scroll-cue" aria-hidden="true">
-          <span>Scroll to begin</span>
+          <span>Scroll to read the code</span>
           <i />
         </div>
       </section>
@@ -130,6 +118,7 @@ export default function Home() {
               <div className="caps" style={{ marginTop: 26 }}>
                 {capabilities.map((c) => (
                   <div className="cap" key={c.title}>
+                    <span className="cap-file mono">{c.file}</span>
                     <h3>{c.title}</h3>
                     <p>{c.body}</p>
                     <span className="mono">{c.tech}</span>

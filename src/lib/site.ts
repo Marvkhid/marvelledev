@@ -4,7 +4,7 @@ export const site = {
   name: 'MarvelleDev',
   person: 'Marvel Adeniyi',
   firstName: 'Marvel',
-  role: 'Full-Stack Software Developer',
+  role: 'Full-Stack Software Engineer',
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://marvelledev.vercel.app',
   email: 'adeniyimarv@gmail.com',
   phoneDisplay: '0810 738 7326',
@@ -452,16 +452,19 @@ export const stack = [
 
 export const capabilities = [
   {
+    file: 'frontend.tsx',
     title: 'Frontend engineering',
     body: 'Interfaces in React and Next.js: component architecture, responsive layouts and the small details that make a product feel finished.',
     tech: 'React · Next.js · TypeScript · Tailwind CSS',
   },
   {
+    file: 'server.ts',
     title: 'Backend and APIs',
     body: 'Node and NestJS services, REST endpoints, authentication and the business logic behind the screens.',
     tech: 'Node.js · NestJS · REST APIs',
   },
   {
+    file: 'schema.prisma',
     title: 'Data and persistence',
     body: 'Relational models in PostgreSQL with Prisma, migrations, and the queries that keep records correct as a product grows.',
     tech: 'PostgreSQL · Prisma · Supabase',

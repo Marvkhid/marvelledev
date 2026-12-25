@@ -1,6 +1,6 @@
 # MarvelleDev
 
-Portfolio for **Marvel Adeniyi**, full-stack software developer.
+Portfolio for **Marvel Adeniyi**, full-stack software engineer.
 Next.js 15 (App Router) · React 19 · TypeScript · plain CSS variables (two themes) · zod · nodemailer.
 
 ## Run locally
@@ -53,7 +53,8 @@ It is drawn in canvas and type rather than shipped as a video file, so there is 
 policy to fight, nothing to buffer, and the titles stay sharp at any screen size.
 
 Around it: a game-style chapter rail (`Hud`) driven by any section carrying `data-chapter`, a
-pointer-reactive horizon behind the hero (`WorldCanvas`), a horizontally scrubbed reel
+pointer-reactive horizon behind the hero (`WorldCanvas`, kept but not mounted — the hero uses the
+`HeroCode` editor window), a horizontally scrubbed reel
 (`ReelStrip`) and scene transitions between routes (`app/template.tsx`). Nothing gates the
 content, nothing hijacks scrolling. The HUD only renders when a page has chapters, and hides
 below 1180px.

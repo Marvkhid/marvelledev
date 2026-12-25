@@ -11,8 +11,9 @@ export function Footer() {
         <div className="ft-grid">
           <div>
             <Link href="/" className="brand" aria-label="MarvelleDev, home"><Logo size={28} /><span>MarvelleDev</span></Link>
-            <p className="muted" style={{ marginTop: 14, maxWidth: 280, fontSize: 14.5 }}>
-              Full-stack software development for businesses that need working products, not brochures.
+            <p className="muted" style={{ marginTop: 14, maxWidth: 300, fontSize: 14.5 }}>
+              Software engineer in Lagos. I design, build and ship web products — interface, API
+              and database.
             </p>
             <a className="btn btn-sm" href={`mailto:${site.email}?subject=${encodeURIComponent('Project enquiry')}`} style={{ marginTop: 8 }}>Email me</a>
           </div>
@@ -48,6 +49,7 @@ export function Footer() {
 
         <div className="ft-bot">
           <span>© {new Date().getFullYear()} {site.person} · {site.location}</span>
+          <span className="muted">built with Next.js · TypeScript · deployed on Vercel</span>
           <span className="row" style={{ gap: 18 }}>
             <ReplayIntro />
             <ThemeToggle />

@@ -13,21 +13,21 @@ import { site } from '@/lib/site';
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: 'Marvel Adeniyi — Full-Stack Software Developer',
+    default: 'Marvel Adeniyi — Full-Stack Software Engineer',
     template: '%s · MarvelleDev',
   },
   description:
-    'Marvel Adeniyi is a full-stack software developer building websites, web applications and business systems with React, Next.js, Node, NestJS and PostgreSQL.',
+    'Marvel Adeniyi is a full-stack software engineer building web applications and business systems with TypeScript, React, Next.js, Node, NestJS and PostgreSQL.',
   applicationName: site.name,
   authors: [{ name: site.person, url: site.url }],
   creator: site.person,
   openGraph: {
     type: 'website',
     siteName: site.name,
-    title: 'Marvel Adeniyi — Full-Stack Software Developer',
+    title: 'Marvel Adeniyi — Full-Stack Software Engineer',
     description:
-      'I build digital products that solve real problems: websites, web applications and the systems behind them.',
-    images: [{ url: '/images/og.jpg', width: 1200, height: 630, alt: 'Marvel Adeniyi, full-stack software developer' }],
+      'Software engineer in Lagos. I design, build and ship web products: the interface, the API and the database.',
+    images: [{ url: '/images/og.jpg', width: 1200, height: 630, alt: 'Marvel Adeniyi, full-stack software engineer' }],
   },
   twitter: { card: 'summary_large_image' },
   robots: { index: true, follow: true },
@@ -35,14 +35,14 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#F3F5F9' },
-    { media: '(prefers-color-scheme: dark)', color: '#07090F' },
+    { media: '(prefers-color-scheme: light)', color: '#F6F6F2' },
+    { media: '(prefers-color-scheme: dark)', color: '#05070C' },
   ],
   width: 'device-width',
   initialScale: 1,
 };
 
-const themeScript = `try{var t=localStorage.getItem('mv-theme');document.documentElement.dataset.theme=t==='dark'?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}`;
+const themeScript = `try{var t=localStorage.getItem('mv-theme');document.documentElement.dataset.theme=t==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}`;
 
 // Marvel Assistant: the existing Dify agent, loaded through Dify's official
 // embed. Rendered once in the document head so the widget initialises exactly
@@ -51,7 +51,7 @@ const assistantConfig = `window.difyChatbotConfig={token:'X1atAuomTQvJOyJt',base
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-theme="light" suppressHydrationWarning>
+    <html lang="en" data-theme="dark" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <script dangerouslySetInnerHTML={{ __html: assistantConfig }} />
